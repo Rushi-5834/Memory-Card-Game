@@ -1,0 +1,140 @@
+/* basic reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #f5efe6;
+  font-family: 'Lora', serif;
+  text-align: center;
+  padding: 30px 10px;
+  color: #3b2a1a;
+}
+
+/* header */
+.header h1 {
+  font-family: 'Caveat', cursive;
+  font-size: 3rem;
+}
+
+.header span {
+  color: #c0622f;
+}
+
+.tag {
+  font-style: italic;
+  opacity: 0.7;
+  margin-bottom: 20px;
+}
+
+/* stats */
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 25px;
+}
+
+.statBox p {
+  font-size: 0.8rem;
+  opacity: 0.7;
+}
+
+.statBox span {
+  font-family: 'Caveat', cursive;
+  font-size: 1.8rem;
+  color: #c0622f;
+}
+
+/* board */
+.board {
+  width: 90%;
+  max-width: 520px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+/* card */
+.card {
+  aspect-ratio: 3/4;
+  perspective: 800px;
+  cursor: pointer;
+}
+
+.inner {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  transition: transform 0.5s;
+  transform-style: preserve-3d;
+}
+
+.card.flipped .inner,
+.card.matched .inner {
+  transform: rotateY(180deg);
+}
+
+.face {
+  position: absolute;
+  inset: 0;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  backface-visibility: hidden;
+}
+
+/* back */
+.back {
+  background: #c0622f;
+  color: white;
+  font-size: 1.8rem;
+}
+
+/* front */
+.front {
+  background: #fff8ef;
+  transform: rotateY(180deg);
+  font-size: 2rem;
+}
+
+.card.matched .front {
+  background: #e9f5ea;
+}
+
+/* button */
+button {
+  margin-top: 20px;
+  padding: 8px 20px;
+  border: none;
+  border-radius: 30px;
+  background: #c0622f;
+  color: white;
+  font-family: 'Caveat', cursive;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+/* overlay */
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+  display: none;
+  align-items: center;
+  justify-content: center;
+}
+
+.overlay.show {
+  display: flex;
+}
+
+.popup {
+  background: #f5efe6;
+  padding: 30px;
+  border-radius: 12px;
+}

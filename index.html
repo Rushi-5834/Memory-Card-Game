@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Memory Card Game</title>
+
+  <!-- Google fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=Lora:ital@0;1&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <h1>Memory <span>Game</span></h1>
+    <p class="tag">flip • match • win</p>
+  </header>
+
+  <!-- stats -->
+  <div class="stats">
+    <div class="statBox">
+      <p>Moves</p>
+      <span id="moves">0</span>
+    </div>
+
+    <div class="statBox">
+      <p>Time</p>
+      <span id="time">0:00</span>
+    </div>
+
+    <div class="statBox">
+      <p>Pairs</p>
+      <span id="pairs">0/8</span>
+    </div>
+  </div>
+
+  <!-- board -->
+  <div id="board" class="board"></div>
+
+  <div class="controls">
+    <button id="restartBtn">New Game</button>
+  </div>
+
+  <!-- win popup -->
+  <div id="winBox" class="overlay">
+    <div class="popup">
+      <h2>🎉 You won!</h2>
+      <p id="finalStats"></p>
+      <button id="playAgainBtn">Play Again</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
